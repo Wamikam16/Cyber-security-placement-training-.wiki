@@ -29,10 +29,10 @@ TBomb is a free and open-source tool available on GitHub which is used to perfor
 
  1. Search TBomb tool in github and download the tool using gitclone.
  2. After installation 
- ## python --version
- ## sudo apt install git
- ## gitclone https://github.com/TheSpeedX/TBomb.git
- ## cd tbomb
- ## bash TBomb.sh
+  python --version
+  sudo apt install git
+  gitclone https://github.com/TheSpeedX/TBomb.git
+  cd tbomb
+  bash TBomb.sh
  3. Select attack type enter the victim mobile number also select the number of times 
 
