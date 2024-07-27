@@ -1,7 +1,10 @@
 Step 1: Open parrot OS
+
 Step 2: Install crunch
         sudo apt install crunch
+
 Step 3: After installation use crunch -h
+
 Step 4:crunch 7 7 1234567890 -t wamik@@@ -o wordlist-output.txt 
 
 ![1](https://github.com/user-attachments/assets/e2cb367a-aa1a-477c-a61d-560ba0fa8bee)
