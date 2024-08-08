@@ -1,6 +1,8 @@
-runch -Crunch is a wordlist generator where you can specify a standard character set or any set of characters to be used in generating the wordlists. The wordlists are created through combination and permutation of a set of characters. You can determine the amount of characters and list size.
+Crunch -Crunch is a wordlist generator where you can specify a standard character set or any set of characters to be used in generating the wordlists. The wordlists are created through combination and permutation of a set of characters. You can determine the amount of characters and list size.
+
 PROCEDURE
-PROCEDURE : step 1 - Get the CRUNCH tool from github
+
+step 1 - Get the CRUNCH tool from github
 
 step 2 - open terminal type sudo apt install crunch and get installed...
 
